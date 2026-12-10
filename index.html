@@ -25,6 +25,7 @@
   --c-animer:#1E3FB8;
   --c-jouer:#6950A1;
   --c-oral:#B36305;
+  --c-autonomie:#84B817;
   --c-ressources:#00782A;
   --c-inclusion:#9B0058;
   --c-former:#F2A900;
@@ -284,7 +285,8 @@ a{color:inherit}
     {"id":"concevoir","name":"Concevoir","desc":"Bâtir séquences et séances à partir du programme 2025.","icon":"compass"},
     {"id":"animer","name":"Gérer la classe","desc":"Organiser l’espace, le temps, le bruit et l’ambiance.","icon":"spark"},
     {"id":"oral","name":"Oral & projets","desc":"Faire prendre la parole : rituels, débats, travail de groupe, WebTV.","icon":"chat"},
-    {"id":"jouer","name":"Jeux & quiz","desc":"Réviser et faire parler la classe en jouant, au tableau ou sur les écrans des élèves.","icon":"dice"},
+    {"id":"jouer","name":"Jeux en classe entière","desc":"Des jeux à projeter ou à lancer en direct sur les écrans des élèves, pour toute la classe.","icon":"dice"},
+    {"id":"autonomie","name":"Jeux en autonomie","desc":"Des jeux pour réviser seul, en binômes ou en petits groupes.","icon":"cards"},
     {"id":"evaluer","name":"Évaluer","desc":"Suivre les progrès par compétences et comprendre les erreurs.","icon":"gauge"},
     {"id":"ressources","name":"Ressources & culture","desc":"Trouver des supports authentiques et de quoi les didactiser.","icon":"book"},
     {"id":"inclusion","name":"Inclusion & bien-être","desc":"Adapter pour chaque élève, au-delà de l’anglais.","icon":"heart"},
@@ -314,12 +316,13 @@ a{color:inherit}
     {"id":"webtv","line":"oral","name":"WebTV Studio","short":"WebTV Studio","desc":"La rédaction de votre WebTV scolaire : les élèves écrivent leurs articles, vous montez les émissions et vous les lisez au prompteur le jour du tournage.","url":"https://brot2you.github.io/Webtv-Studio/","tags":["Projet","Oral","Prompteur","Espace prof"]},
     {"id":"teamquest","line":"oral","name":"Team Quest","short":"Team Quest","desc":"Organiser le travail de groupe : rôles tirés au sort (Team Leader, Timekeeper, Spokesperson…), une mission par équipe, des outils pour chaque rôle et des badges. Une tablette par équipe suffit.","url":"https://brot2you.github.io/Team-quest/","tags":["Travail de groupe","Rôles","Tablette"]},
     {"id":"debateit","line":"oral","name":"DEBATE IT!","short":"DEBATE IT!","desc":"Préparer puis projeter un débat en classe : motion, équipes pour et contre, rôles, jury, temps de parole chronométré et vote. Formats variés, dont le fishbowl. En anglais ou en EMC.","url":"https://brot2you.github.io/debate-it/","tags":["Débat","Oral","EMC","Projection"]},
-    {"id":"flashpop","line":"jouer","name":"FlashPop","short":"FlashPop","desc":"Créer ses paquets de cartes mémoire et les transformer en jeux de révision, à partager avec les élèves. Langues, sciences, maths. Gratuit, sans compte.","url":"https://brot2you.github.io/Flashpop/","tags":["Flashcards","Révisions","Partage élèves"]},
+    {"id":"flashpop","line":"autonomie","name":"FlashPop","short":"FlashPop","desc":"Créer ses paquets de cartes mémoire et les transformer en jeux de révision, à partager avec les élèves. Langues, sciences, maths. Gratuit, sans compte.","url":"https://brot2you.github.io/Flashpop/","tags":["Flashcards","Révisions","Partage élèves"]},
     {"id":"bingopop","line":"jouer","name":"Bingo Pop","short":"Bingo Pop","desc":"Créer ses boules (mots, images, questions), lancer le tirage au tableau et générer des cartons à imprimer ou à jouer sur téléphone en mode élèves.","url":"https://brot2you.github.io/Bingo-pop/","tags":["Jeux","TNI","Cartons imprimables"]},
     {"id":"buzzarena","line":"jouer","name":"Buzz Arena","short":"Buzz Arena","desc":"Transformer les écrans des élèves en buzzers : vous lancez la partie, ils rejoignent avec un code ou un QR code, en solo ou par équipes. Le premier qui buzze a la main.","url":"https://brot2you.github.io/Buzz-arena/","tags":["Multijoueur","Buzzer","Équipes","Smartphone"]},
-    {"id":"gameon","line":"jouer","name":"GAME ON! English","short":"GAME ON!","desc":"Une trentaine de jeux d’anglais à remplir avec votre vocabulaire : pendu, bataille navale, memory, dominos, jeu de l’oie, Happy Families… Seul contre l’ordinateur ou à deux.","url":"https://brot2you.github.io/game-on/","tags":["Jeux","Contre l’ordinateur","Duo","Tablette"]},
-    {"id":"duopop","line":"jouer","name":"DUO POP!","short":"DUO POP!","desc":"Le jeu de cartes à symbole commun, façon Dobble, pour la classe de langues : packs de la 6e à la 3e en anglais, espagnol, allemand ou italien, cartes personnalisables et à imprimer.","url":"https://brot2you.github.io/duo-pop/","tags":["Jeux","Vocabulaire","Multilingue","Imprimable"]},
+    {"id":"gameon","line":"autonomie","name":"GAME ON! English","short":"GAME ON!","desc":"Une trentaine de jeux d’anglais à remplir avec votre vocabulaire : pendu, bataille navale, memory, dominos, jeu de l’oie, Happy Families… Seul contre l’ordinateur ou à deux.","url":"https://brot2you.github.io/game-on/","tags":["Jeux","Contre l’ordinateur","Duo","Tablette"]},
+    {"id":"duopop","line":"autonomie","name":"DUO POP!","short":"DUO POP!","desc":"Le jeu de cartes à symbole commun, façon Dobble, pour la classe de langues : packs de la 6e à la 3e en anglais, espagnol, allemand ou italien, cartes personnalisables et à imprimer.","url":"https://brot2you.github.io/duo-pop/","tags":["Jeux","Vocabulaire","Multilingue","Imprimable"]},
     {"id":"boardpop","line":"jouer","name":"BOARD POP!","short":"BOARD POP!","desc":"Des jeux de plateau à projeter, à jouer par équipes : Snakes and Ladders, jeu de l’oie, Trivial Pursuit… Chaque case pose une question tirée de vos propres decks, à importer et exporter.","url":"https://brot2you.github.io/board-pop/","tags":["Jeux de plateau","Équipes","TNI","Questions perso"]},
+    {"id":"swatit","line":"jouer","name":"SWAT IT!","short":"SWAT IT!","desc":"Le jeu de la tapette à mouches à projeter : des grilles de mots en images, GIF ou emojis, la voix prononce le mot et le premier élève qui tape la bonne carte marque le point. Écran élèves séparé.","url":"https://brot2you.github.io/swat-it/","tags":["Jeux","Vocabulaire","Synthèse vocale","TNI"]},
     {"id":"skillpop","line":"evaluer","name":"Skillpop","short":"Skillpop","desc":"Évaluer par compétences et suivre le profil de chaque élève sous forme de radar.","url":"https://brot2you.github.io/Skillpop/","tags":["Évaluation","CECRL"]},
     {"id":"errordetective","line":"evaluer","name":"Error Detective","short":"Error Detective","desc":"Transformer les erreurs des élèves en enquêtes : comprendre d’où vient l’erreur, puis choisir la remédiation et les exercices qui vont avec. Programmes 2025.","url":"https://brot2you.github.io/Error-Detective/","tags":["Collège","Lycée","Erreurs","Remédiation"]},
     {"id":"markit","line":"evaluer","name":"Mark It!","short":"Mark It!","desc":"Corriger un paquet de copies vite et bien : barème par critères, notes et appréciations élève par élève, statistiques de classe et liste des élèves à accompagner. Export CSV.","url":"https://brot2you.github.io/mark-it/","tags":["Correction","Barème","Appréciations","Export CSV"]},
@@ -345,7 +348,7 @@ a{color:inherit}
 
   var DATA = JSON.parse(document.getElementById("data").textContent);
   var FAV_KEY = "teacherline-favs";
-  var LIGHT_LINES = { former: true, evaluer: true };
+  var LIGHT_LINES = { former: true, evaluer: true, autonomie: true };
 
   var ICONS = {
     compass: '<path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/>',
@@ -353,6 +356,7 @@ a{color:inherit}
     book: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20"/>',
     heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
     chat: '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/>',
+    cards: '<rect x="3" y="6" width="11" height="15" rx="2"/><path d="M10 3h9a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-1"/>',
     dice: '<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2"/><circle cx="15" cy="15" r="1.2"/><circle cx="15" cy="9" r="1.2"/><circle cx="9" cy="15" r="1.2"/>',
     gauge: '<path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/>',
     cap: '<path d="M2 9l10-5 10 5-10 5zM6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/>',
